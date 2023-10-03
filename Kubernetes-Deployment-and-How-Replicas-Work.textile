@@ -1,0 +1,39 @@
+Deployment in Kubernetes is very IMPORTANT.
+
+It brings your pods to life with a touch of joy.
+
+In short, deployment defines the desired state of a set of Pods.
+
+After the app is launched with a deployment, Kubernetes makes sure desired state is always maintained.
+
+
+Nginx deployment with 2 pods:
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+name: nginx-deployment
+spec:
+replicas: 2
+selector:
+matchLabels:
+app: Nginx
+template:
+metadata:
+labels:
+app: Nginx
+spec:
+containers:
+— name: Nginx
+image: nginx:latest
+ports:
+— containerPort: 80
+
+If this is deployed, Kubernetes makes sure 2 Nginx pods are always running at any point in time.
+
+Uses:
+↳ Deployments come in handy to scale application up and down very smoothly.
+→ Also supports rollback to previous app versions when there are any problems.
+
+
+If this is useful, please follow me on GitHub
