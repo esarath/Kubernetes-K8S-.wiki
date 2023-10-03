@@ -1,7 +1,5 @@
 Deployment in Kubernetes is very IMPORTANT.
 
-It brings your pods to life with a touch of joy.
-
 In short, deployment defines the desired state of a set of Pods.
 
 After the app is launched with a deployment, Kubernetes makes sure desired state is always maintained.
