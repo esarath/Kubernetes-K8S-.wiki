@@ -11,7 +11,7 @@ To bring some happiness, An alpha feature in Kubernetes helps you speed things u
 
 In the StatefulSet definition file, under rollingUpdate spec you can now mention a new field — “maxUnavailable”
 
-
+!!https://dell-my.sharepoint.com/:i:/r/personal/sarath_babu_virtustream_com/Documents/Desktop/tech_talks/k8s/github-update/Faster%20Rollouts%20in%20Kubernetes%20Statefulset.PNG?csf=1&web=1&e=PiNu2l!!
 
 What does it do?
 
